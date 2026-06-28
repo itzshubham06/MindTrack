@@ -1,0 +1,2 @@
+C:/Users/shubh/MindTrack/android/app/.cxx/Debug/ixf5n3p7/x86_64/CMakeFiles/edit_cache.dir
+C:/Users/shubh/MindTrack/android/app/.cxx/Debug/ixf5n3p7/x86_64/CMakeFiles/rebuild_cache.dir

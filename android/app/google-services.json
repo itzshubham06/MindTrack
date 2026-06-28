@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "435600471723",
+    "project_id": "mindtrack-1ee36",
+    "storage_bucket": "mindtrack-1ee36.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:435600471723:android:ebd5cfe7302c4e6ba929ee",
+        "android_client_info": {
+          "package_name": "com.example.mindtrack"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCPoRknjg5qIlMAWekXmNJqUXozKwj2J-E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
